@@ -66,10 +66,10 @@ Optional vision path (real photo reading):
 
 ## 5. Demo video (under 3:00)
 
-- ✅ Demo video produced: `downloads/snaptbm_demo.mp4` — 2:14.7, 1280×720, H.264 + AAC,
-  English UI (KO toggle shown mid-video), English narration (TTS voice Charon), title card
-  opening with the competition name, architecture + code scenes, end card.
-  Script/whatever: `docs/DEMO_SCRIPT.md`. (End card live-URL line pending Amplify deploy.)
+- ✅ Demo video produced (v2, English UI): `downloads/snaptbm_demo.mp4` — 2:16.8, 1280×720,
+  H.264 + AAC, English-default UI with a ~4.5 s 한국어 toggle mid-video, English narration
+  (TTS voice Charon), title card opening with the competition name, architecture + code
+  scenes, English A4 print preview, end card. (End card live-URL line pending Amplify deploy.)
 - ⬜ Upload the MP4, following [`docs/DEMO_SCRIPT.md`](DEMO_SCRIPT.md) for title/description.
 - ⬜ First spoken line: this is a submission for the **AWS Amplify your Ideas Competition**.
 - ⬜ Upload **publicly** to YouTube (or Vimeo / Facebook Video / Youku) — no copyrighted music.
