@@ -34,13 +34,18 @@ marked ⬜ needs the user's AWS account, Builder Center session, or recording.
 
 > **AWS account status (2026-12-29):** a new free-tier account was created with Google
 > (`kim6323b12@gmail.com`): management account `328517706947`, org `o-5zpz5ih4ia`.
-> The first USD $1 payment-method hold was declined (temporary insufficient balance); the
-> card was topped up and re-authenticated via 3-D Secure ("card added successfully"), but
-> the management account was then closed by AWS pending review (0 projects, Create project
-> disabled). **AWS Support case `179852780100352`** (Account Activation → Account
-> Verification, status Open, opened 2026-12-29 16:03 KST) requests manual review and
-> reactivation. Reply expected at kim6323b12@gmail.com within 24 h. The live URL below is
-> blocked until AWS reopens the account.
+> AWS's fraud-prevention team emailed `fraud-prevention@aws.com` ("AWS Projects Suspended:
+> Response Required", 15:55 KST) requesting **identity verification documents** — a
+> government-issued ID of the account holder and a recent payment-method statement showing
+> the card's last 4 digits, holder name and billing address — by **2026-12-30**, uploadable
+> through the secure `upload.aws.amazon.com` link in that email (individual account;
+> legible, ≤2 months old, no password; PNG/JPG/PDF ≤4 MB). The first USD $1 payment hold
+> had also been declined (temporary insufficient balance) and the card was later re-added
+> and 3-D-Secure-authenticated ("card added successfully"). **AWS Support case
+> `179852780100352`** (Account Activation → Account Verification, Open, opened 2026-12-29
+> 16:03 KST) asks for manual review/reactivation. The live URL below is blocked until AWS
+> reviews the documents and restores the account. Do not create another AWS account while
+> the review is pending.
 
 ```bash
 aws login                                        # or: aws sso login
