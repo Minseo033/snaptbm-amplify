@@ -1,0 +1,412 @@
+{
+  "scenarios": [
+    {
+      "id": "scaffold-exterior",
+      "task": "work-at-height",
+      "title": {
+        "ko": "3층 외벽 비계 작업",
+        "en": "Third-floor exterior scaffold"
+      },
+      "place": {
+        "ko": "신축 공사 현장 · 외벽 3층",
+        "en": "New-build site · exterior, 3rd floor"
+      },
+      "image": "/samples/scaffold.jpg",
+      "photoAlt": {
+        "ko": "3층 외벽 강관비계 위에 선 작업자. 안전대 걸고리가 체결되지 않은 채 늘어져 있고, 외측 난간이 없으며 발판 위에 벽돌과 망치가 놓여 있다.",
+        "en": "A worker on steel pipe scaffolding at the third-floor exterior. His lanyard hooks hang unclipped, the outer guardrail is missing, and bricks and a hammer sit on the planks."
+      },
+      "summary": {
+        "ko": "외측 난간이 빠진 발판 끝에서 안전대를 체결하지 않고 작업 중이다. 발판 틈과 자재 적치까지 겹쳐 추락·낙하 위험이 가장 높다.",
+        "en": "A worker is on an open platform edge with no guardrail and an unclipped lanyard. A lifted plank and loose materials add fall and dropped-object risk."
+      },
+      "hazards": [
+        {
+          "id": "sc-rail",
+          "severity": "critical",
+          "title": {
+            "ko": "외측 안전난간 없음",
+            "en": "No guardrail on the outer platform edge"
+          },
+          "evidence": {
+            "ko": "작업자가 서 있는 발판 바깥쪽에 상부 난간과 중간 난간이 보이지 않는다. 발판 끝이 3층 외벽 개구부 높이다.",
+            "en": "The outer side of the plank the worker stands on has no top or mid rail. The deck edge sits at third-floor opening height."
+          },
+          "action": {
+            "ko": "작업 전 외측에 상부·중간 난간과 발끝막이판을 설치한다. 설치 전에는 발판 끝에서 1m 이상 떨어져 작업한다.",
+            "en": "Install top and mid guardrails plus toe boards along the outer edge before work. Until then, keep 1 m back from the edge."
+          },
+          "rule": {
+            "ko": "산업안전보건기준에 관한 규칙 제43조(개구부 등의 방호 조치), 제56조(작업발판의 구조)",
+            "en": "OSH Standards Rule, Art. 43 (edge and opening protection), Art. 56 (work platform structure)"
+          },
+          "marker": { "x": 0.255, "y": 0.53 }
+        },
+        {
+          "id": "sc-lanyard",
+          "severity": "critical",
+          "title": {
+            "ko": "안전대 걸고리 미체결",
+            "en": "Lanyard hooks not clipped"
+          },
+          "evidence": {
+            "ko": "안전대는 몸에 착용했지만 걸고리 두 개가 허벅지 옆에 그대로 늘어져 있다. 걸 수 있는 부착설비에 연결돼 있지 않다.",
+            "en": "The harness is on, but both hooks dangle unclipped beside his thigh. They are not attached to any anchor."
+          },
+          "action": {
+            "ko": "상부 체결점에 걸고리를 걸고, 이동할 때는 두 개 중 하나는 항상 체결 상태를 유지한다.",
+            "en": "Clip to an overhead anchor. When moving, keep at least one hook attached at all times."
+          },
+          "rule": {
+            "ko": "산업안전보건기준에 관한 규칙 제44조(안전대의 부착설비 등), 제32조(보호구의 지급 등)",
+            "en": "OSH Standards Rule, Art. 44 (safety belt anchors), Art. 32 (PPE)"
+          },
+          "marker": { "x": 0.47, "y": 0.47 }
+        },
+        {
+          "id": "sc-plank",
+          "severity": "high",
+          "title": {
+            "ko": "들뜬 발판과 벌어진 틈",
+            "en": "Lifted plank with an open gap"
+          },
+          "evidence": {
+            "ko": "작업자 왼쪽 발판 한 장이 끝이 들려 있고, 옆 발판과의 틈으로 아래가 그대로 보인다.",
+            "en": "One plank to the worker's left is tilted up, and the gap to the next plank opens straight down."
+          },
+          "action": {
+            "ko": "들뜬 발판을 고정하고 발판 간 틈을 3cm 이하로 맞춘다. 발판은 둘 이상의 지지물에 고정한다.",
+            "en": "Fix the lifted plank and close deck gaps to 3 cm or less. Secure planks to at least two supports."
+          },
+          "rule": {
+            "ko": "산업안전보건기준에 관한 규칙 제56조(작업발판의 구조)",
+            "en": "OSH Standards Rule, Art. 56 (work platform structure)"
+          },
+          "marker": { "x": 0.405, "y": 0.55 }
+        },
+        {
+          "id": "sc-materials",
+          "severity": "high",
+          "title": {
+            "ko": "발판 끝 자재·공구 방치",
+            "en": "Bricks and tools left near the open edge"
+          },
+          "evidence": {
+            "ko": "작업자 오른쪽에 벽돌 더미와 망치가 난간 없는 발판 끝 가까이 놓여 있다.",
+            "en": "A stack of bricks and a hammer sit near the unguarded edge on the worker's right."
+          },
+          "action": {
+            "ko": "자재는 발판 안쪽에 정리하고 적재하중을 넘기지 않는다. 공구에는 달림줄을 매단다.",
+            "en": "Move materials to the inner side of the deck and stay under the rated load. Tether hand tools."
+          },
+          "rule": {
+            "ko": "산업안전보건기준에 관한 규칙 제55조(작업발판의 최대적재하중)",
+            "en": "OSH Standards Rule, Art. 55 (platform load limit)"
+          },
+          "marker": { "x": 0.65, "y": 0.51 }
+        }
+      ],
+      "tbm": [
+        {
+          "ko": "3층 외벽 발판입니다. 난간 없는 끝단에 서지 마세요.",
+          "en": "Third-floor exterior deck. Do not stand on the open edge without a guardrail."
+        },
+        {
+          "ko": "안전대 고리는 위쪽에 겁니다. 옮길 때도 하나는 걸어 두세요.",
+          "en": "Clip your lanyard overhead. Keep one hook on while you move."
+        },
+        {
+          "ko": "들뜬 발판은 밟지 말고, 틈을 3cm 이하로 고친 뒤 작업합니다.",
+          "en": "Do not step on the lifted plank. Close the gap to 3 cm or less first."
+        },
+        {
+          "ko": "벽돌과 망치는 발판 안쪽으로, 발판 아래 출입은 막아 둡니다.",
+          "en": "Keep bricks and hammers back from the edge. Barricade the ground below."
+        },
+        {
+          "ko": "위험하면 작업을 멈추고 반장에게 바로 알립니다.",
+          "en": "If anything feels unsafe, stop and call the foreman."
+        }
+      ],
+      "checklist": [
+        { "id": "sc-c1", "hazardId": "sc-rail", "text": { "ko": "외측 상부·중간 난간과 발끝막이판 설치", "en": "Top and mid guardrails and toe boards installed on the outer edge" } },
+        { "id": "sc-c2", "hazardId": "sc-lanyard", "text": { "ko": "안전대 걸고리 체결 확인", "en": "Lanyard hooks clipped to an anchor" } },
+        { "id": "sc-c3", "hazardId": "sc-plank", "text": { "ko": "들뜬 발판 고정, 틈 3cm 이하", "en": "Lifted plank fixed, gaps at or under 3 cm" } },
+        { "id": "sc-c4", "hazardId": "sc-materials", "text": { "ko": "자재·공구 정리, 적재하중 확인", "en": "Materials and tools moved in, load limit checked" } },
+        { "id": "sc-c5", "hazardId": null, "text": { "ko": "발판 아래 출입금지 구역 설정", "en": "Exclusion zone set below the deck" } },
+        { "id": "sc-c6", "hazardId": null, "text": { "ko": "작업자 전원 안전모 착용", "en": "All workers wearing hard hats" } }
+      ]
+    },
+    {
+      "id": "panel-basement",
+      "task": "electrical",
+      "title": {
+        "ko": "지하 기계실 배전반 점검",
+        "en": "Basement electrical panel check"
+      },
+      "place": {
+        "ko": "건물 지하 기계실 · 배전반",
+        "en": "Building basement · electrical room"
+      },
+      "image": "/samples/panel.jpg",
+      "photoAlt": {
+        "ko": "문이 열린 채 전원이 들어와 있는 배전반 앞에 쪼그려 앉은 작업자. 면장갑 차림으로 테스터기를 대고 있고, 아래 바닥에는 물이 고여 있다.",
+        "en": "A worker crouches in front of an open, energized distribution panel, probing with a multimeter in cloth gloves; water pools on the floor below."
+      },
+      "summary": {
+        "ko": "충전부가 드러난 배전반에 면장갑 차림으로 접근하고 있다. 발밑에는 물이 고여 감전 위험이 겹쳤다.",
+        "en": "An open energized panel is being probed in cloth gloves while water pools at the worker's feet. Electrocution risk compounds."
+      },
+      "hazards": [
+        {
+          "id": "pn-live",
+          "severity": "critical",
+          "title": {
+            "ko": "충전 중인 배전반 개방",
+            "en": "Energized panel left open"
+          },
+          "evidence": {
+            "ko": "차단기와 부스바가 그대로 드러나 있다. 전원 차단·잠금·꼬리표(LOTO) 표시가 없다.",
+            "en": "Breakers and busbars are exposed. There is no lockout/tagout on the supply."
+          },
+          "action": {
+            "ko": "작업 전 해당 회로를 차단하고 잠금장치와 꼬리표를 단 뒤, 검전기로 무전압을 확인한다.",
+            "en": "De-energize the circuit, apply lock and tag, then verify no voltage with a tester before work."
+          },
+          "rule": {
+            "ko": "산업안전보건기준에 관한 규칙 제319조(정전전로에서의 전기작업)",
+            "en": "OSH Standards Rule, Art. 319 (work on de-energized circuits)"
+          },
+          "marker": { "x": 0.575, "y": 0.255 }
+        },
+        {
+          "id": "pn-gloves",
+          "severity": "critical",
+          "title": {
+            "ko": "절연장갑 없이 충전부 근접",
+            "en": "Probing live parts in cloth gloves"
+          },
+          "evidence": {
+            "ko": "작업자가 면장갑 차림으로 테스터기 탐침을 충전부에 대고 있다. 절연장갑과 절연 방호구가 없다.",
+            "en": "The worker holds a probe near live parts wearing cloth gloves. No insulating gloves or barriers."
+          },
+          "action": {
+            "ko": "전원을 차단한 뒤 절연장갑, 절연매트, 절연공구를 착용하고 작업한다.",
+            "en": "Shut off the supply first, then use insulating gloves, mat, and tools."
+          },
+          "rule": {
+            "ko": "산업안전보건기준에 관한 규칙 제321조(충전전로에서의 전기작업), 제323조(절연용 보호구 등의 사용)",
+            "en": "OSH Standards Rule, Art. 321 (work on energized circuits), Art. 323 (insulating PPE)"
+          },
+          "marker": { "x": 0.505, "y": 0.51 }
+        },
+        {
+          "id": "pn-water",
+          "severity": "high",
+          "title": {
+            "ko": "젖은 바닥 위에서 전기작업",
+            "en": "Electrical work over a wet floor"
+          },
+          "evidence": {
+            "ko": "배전반 아래 콘크리트 바닥에 물이 고여 있다. 누수 또는 침수 상태다.",
+            "en": "Water pools on the concrete floor under the panel. Evidence of a leak or flooding."
+          },
+          "action": {
+            "ko": "전원을 내리고 누수 원인을 찾아 물을 제거·건조한 뒤 작업한다. 바닥에는 절연매트를 깐다.",
+            "en": "Cut power, find and stop the leak, remove and dry the water. Lay an insulating mat."
+          },
+          "rule": {
+            "ko": "산업안전보건기준에 관한 규칙 제321조(충전전로에서의 전기작업)",
+            "en": "OSH Standards Rule, Art. 321 (work on energized circuits)"
+          },
+          "marker": { "x": 0.555, "y": 0.885 }
+        },
+        {
+          "id": "pn-cable",
+          "severity": "medium",
+          "title": {
+            "ko": "하단 케이블 피복 손상·정리 불량",
+            "en": "Damaged cable at the panel bottom"
+          },
+          "evidence": {
+            "ko": "배전반 하단으로 나온 케이블 피복이 벗겨지고 전선이 노출된 채 방치돼 있다.",
+            "en": "Cables leaving the bottom of the panel have torn insulation with conductors left exposed."
+          },
+          "action": {
+            "ko": "피복이 손상된 케이블은 교체하고, 입선부를 마감해 충전부 노출을 막는다.",
+            "en": "Replace damaged cable and seal the entry so no live parts stay exposed."
+          },
+          "rule": null,
+          "marker": { "x": 0.63, "y": 0.645 }
+        }
+      ],
+      "tbm": [
+        {
+          "ko": "배전반 작업입니다. 전원부터 내리고 시작합니다.",
+          "en": "Panel work. Cut the power before anything else."
+        },
+        {
+          "ko": "차단기 잠금·꼬리표 걸고, 검전기로 무전압을 확인하세요.",
+          "en": "Lock and tag the breaker, then verify zero voltage with a tester."
+        },
+        {
+          "ko": "바닥이 젖어 있으면 전원 투입 전에 물부터 닦습니다.",
+          "en": "If the floor is wet, dry it before power goes back on."
+        },
+        {
+          "ko": "절연장갑·절연매트 없이 충전부에 손대지 마세요.",
+          "en": "Never touch live parts without insulating gloves and a mat."
+        },
+        {
+          "ko": "피복 벗겨진 케이블은 오늘 교체합니다.",
+          "en": "Replace the damaged cable today."
+        }
+      ],
+      "checklist": [
+        { "id": "pn-c1", "hazardId": "pn-live", "text": { "ko": "해당 회로 차단·잠금·꼬리표(LOTO) 부착", "en": "Circuit de-energized, lock and tag applied" } },
+        { "id": "pn-c2", "hazardId": "pn-live", "text": { "ko": "검전기로 무전압 확인", "en": "Zero voltage verified with a tester" } },
+        { "id": "pn-c3", "hazardId": "pn-water", "text": { "ko": "누수 차단, 바닥 건조, 절연매트 설치", "en": "Leak stopped, floor dried, insulating mat laid" } },
+        { "id": "pn-c4", "hazardId": "pn-gloves", "text": { "ko": "절연장갑·절연공구 착용", "en": "Insulating gloves and tools in use" } },
+        { "id": "pn-c5", "hazardId": "pn-cable", "text": { "ko": "손상 케이블 교체, 입선부 마감", "en": "Damaged cable replaced, entry sealed" } },
+        { "id": "pn-c6", "hazardId": null, "text": { "ko": "전원 복구 전 작업자 이탈 확인", "en": "Everyone clear before re-energizing" } }
+      ]
+    },
+    {
+      "id": "trench-sidewalk",
+      "task": "excavation",
+      "title": {
+        "ko": "인도 옆 터파기",
+        "en": "Trench beside the sidewalk"
+      },
+      "place": {
+        "ko": "도심 도로변 · 보도 옆 굴착",
+        "en": "Urban street · excavation next to a sidewalk"
+      },
+      "image": "/samples/trench.jpg",
+      "photoAlt": {
+        "ko": "인도 옆 깊은 트렌치. 흙막이 없이 수직으로 파여 있고, 파낸 흙이 가장자리에 쌓여 있으며, 작업자가 트렌치 바닥에서 새는 배관 옆에 서 있다.",
+        "en": "A deep trench beside a sidewalk: vertical walls with no shoring, spoil piled at the edge, and a worker standing at the bottom next to a leaking pipe."
+      },
+      "summary": {
+        "ko": "흙막이 없는 수직 굴착면에 토석을 가장자리에 쌓아 두고 작업자가 안에 있다. 붕괴 시 대피 시간이 없다.",
+        "en": "Unshored vertical walls, spoil piled at the edge, and a worker at the bottom. A collapse leaves no time to escape."
+      },
+      "hazards": [
+        {
+          "id": "tr-wall",
+          "severity": "critical",
+          "title": {
+            "ko": "흙막이 없는 수직 굴착면",
+            "en": "Vertical trench walls without shoring"
+          },
+          "evidence": {
+            "ko": "깊이 2m 안팎의 굴착 벽면이 흙막이 지보공 없이 수직으로 서 있다. 벽면 토사가 갈라지고 떨어진 흙이 보인다.",
+            "en": "Roughly 2 m deep walls stand vertical with no shoring. Soil is cracking and falling from the face."
+          },
+          "action": {
+            "ko": "흙막이 지보공 또는 안전한 구배를 적용한다. 적용 전에는 트렌치 안 작업을 중지한다.",
+            "en": "Install shoring or cut back to a safe slope. Stop trench work until it is in place."
+          },
+          "rule": {
+            "ko": "산업안전보건기준에 관한 규칙 제339조(굴착면의 붕괴 등에 의한 위험방지), 제340조(굴착작업 시 위험방지)",
+            "en": "OSH Standards Rule, Art. 339 (excavation slope and collapse), Art. 340 (excavation safeguards)"
+          },
+          "marker": { "x": 0.56, "y": 0.49 }
+        },
+        {
+          "id": "tr-spoil",
+          "severity": "high",
+          "title": {
+            "ko": "굴착 가장자리 토석 적치",
+            "en": "Spoil piled at the trench edge"
+          },
+          "evidence": {
+            "ko": "파낸 흙과 돌이 터파기 입구 바로 옆에 높게 쌓여 있다. 토석이 흙벽을 누르고 낙하할 수 있다.",
+            "en": "Excavated soil and rock are piled high right at the trench lip, loading the wall and ready to fall."
+          },
+          "action": {
+            "ko": "토석은 굴착면 가장자리에서 이격해 쌓고, 무너질 우려가 있으면 즉시 치운다.",
+            "en": "Stockpile spoil well back from the edge and remove it at once if it can slide."
+          },
+          "rule": {
+            "ko": "산업안전보건기준에 관한 규칙 제340조(굴착작업 시 위험방지)",
+            "en": "OSH Standards Rule, Art. 340 (excavation safeguards)"
+          },
+          "marker": { "x": 0.72, "y": 0.32 }
+        },
+        {
+          "id": "tr-barrier",
+          "severity": "high",
+          "title": {
+            "ko": "방호울타리·출입 통제·사다리 없음",
+            "en": "No barrier, no egress ladder"
+          },
+          "evidence": {
+            "ko": "근로자가 트렌치 바닥에 서 있고, 가장자리에 울타리·경고테이프·사다리가 보이지 않는다.",
+            "en": "A worker stands at the bottom; there is no barrier, warning tape, or ladder at the edge."
+          },
+          "action": {
+            "ko": "가장자리에 방호울타리와 경고 표지를 설치한다. 출입용 사다리를 설치하고 근로자 외 출입을 통제한다.",
+            "en": "Install edge barriers and warning signs. Add an access ladder and keep others out."
+          },
+          "rule": {
+            "ko": "산업안전보건기준에 관한 규칙 제340조(굴착작업 시 위험방지)",
+            "en": "OSH Standards Rule, Art. 340 (excavation safeguards)"
+          },
+          "marker": { "x": 0.385, "y": 0.49 }
+        },
+        {
+          "id": "tr-water",
+          "severity": "medium",
+          "title": {
+            "ko": "누수 배관 주변 침수",
+            "en": "Water leaking around the pipe"
+          },
+          "evidence": {
+            "ko": "배관 이음부에서 물이 새어 트렌치 바닥에 고여 있다. 흙벽이 약해질 수 있다.",
+            "en": "Water sprays from a pipe joint and pools at the trench bottom, weakening the wall."
+          },
+          "action": {
+            "ko": "누수를 차단하고 고인 물을 제거한 뒤 흙벽 상태를 다시 확인한다. 측구와 비닐 덮개로 침투를 막는다.",
+            "en": "Stop the leak, pump out the water, and re-inspect the walls. Add a side ditch and cover."
+          },
+          "rule": {
+            "ko": "산업안전보건기준에 관한 규칙 제339조제2항(굴착면 침투 예방)",
+            "en": "OSH Standards Rule, Art. 339(2) (prevent water infiltration)"
+          },
+          "marker": { "x": 0.47, "y": 0.7 }
+        }
+      ],
+      "tbm": [
+        {
+          "ko": "깊이 2미터 트렌치입니다. 흙막이 없으면 내려가지 않습니다.",
+          "en": "Two-metre trench. Nobody goes down without shoring."
+        },
+        {
+          "ko": "파낸 흙은 가장자리에 쌓지 말고 멀리 두세요.",
+          "en": "Keep excavated soil well back from the edge."
+        },
+        {
+          "ko": "가장자리에 울타리 치고, 사다리로만 드나듭니다.",
+          "en": "Barrier the edge. Use the ladder only."
+        },
+        {
+          "ko": "물이 새는 곳은 흙이 약해집니다. 물부터 막으세요.",
+          "en": "Leaking water weakens the wall. Stop the water first."
+        },
+        {
+          "ko": "흙이 갈라지거나 떨어지면 즉시 올라와 알립니다.",
+          "en": "If soil cracks or falls, get out and report it."
+        }
+      ],
+      "checklist": [
+        { "id": "tr-c1", "hazardId": "tr-wall", "text": { "ko": "흙막이 지보공 설치 또는 안전구배 확인", "en": "Shoring installed or safe slope confirmed" } },
+        { "id": "tr-c2", "hazardId": "tr-spoil", "text": { "ko": "토석 적치 위치 가장자리에서 이격", "en": "Spoil stockpile moved back from the edge" } },
+        { "id": "tr-c3", "hazardId": "tr-barrier", "text": { "ko": "방호울타리·경고 표지 설치", "en": "Barrier and warning signs installed" } },
+        { "id": "tr-c4", "hazardId": "tr-barrier", "text": { "ko": "트렌치 출입 사다리 설치", "en": "Access ladder in the trench" } },
+        { "id": "tr-c5", "hazardId": "tr-water", "text": { "ko": "누수 차단·고인 물 제거 후 흙벽 재확인", "en": "Leak stopped, water removed, walls re-checked" } },
+        { "id": "tr-c6", "hazardId": null, "text": { "ko": "굴착기계 유도자 배치", "en": "Spotter assigned for the excavator" } }
+      ]
+    }
+  ]
+}

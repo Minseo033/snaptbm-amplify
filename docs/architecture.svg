@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" font-family="Archivo, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <rect width="1200" height="700" fill="#ECEDE8"/>
+  <!-- title -->
+  <rect x="48" y="40" width="14" height="14" fill="#D93A12"/>
+  <text x="74" y="53" font-size="20" font-weight="800" fill="#12171A">SnapTBM architecture</text>
+  <text x="1152" y="53" font-size="14" text-anchor="end" fill="#47535A">AWS Amplify Your Ideas — 2026-12</text>
+
+  <!-- host box -->
+  <rect x="48" y="92" width="540" height="252" fill="#F7F7F3" stroke="#12171A" stroke-width="2"/>
+  <text x="68" y="122" font-size="13" font-weight="700" fill="#47535A">BROWSER — static SPA (React + Vite)</text>
+  <rect x="68" y="140" width="150" height="58" fill="#161C20"/>
+  <text x="143" y="166" font-size="14" font-weight="700" fill="#F2F1EB" text-anchor="middle">Photo input</text>
+  <text x="143" y="184" font-size="11" fill="#9AA5A9" text-anchor="middle">camera / upload / sample</text>
+  <rect x="248" y="140" width="150" height="58" fill="#F7F7F3" stroke="#12171A" stroke-width="2"/>
+  <text x="323" y="166" font-size="14" font-weight="700" fill="#12171A" text-anchor="middle">analyzer.ts</text>
+  <text x="323" y="184" font-size="11" fill="#47535A" text-anchor="middle">one interface</text>
+  <rect x="68" y="242" width="330" height="78" fill="#F7F7F3" stroke="#8E958F" stroke-width="1.5"/>
+  <text x="86" y="266" font-size="13" font-weight="700" fill="#12171A">Worksheet renderer</text>
+  <text x="86" y="285" font-size="11.5" fill="#47535A">grease-pencil rings · stamp verdict · findings</text>
+  <text x="86" y="302" font-size="11.5" fill="#47535A">10s TBM board · checklist · copy / print / save</text>
+  <text x="68" y="334" font-size="11.5" fill="#6C777D">scoring.ts: risk = 100 × (1 − Π(1 − w)) — critical .35 · high .20 · medium .10 · low .04</text>
+  <line x1="218" y1="169" x2="246" y2="169" stroke="#12171A" stroke-width="2"/>
+  <path d="M246 169 l-7 -4 v8 z" fill="#12171A"/>
+
+  <!-- path A: demo -->
+  <rect x="48" y="384" width="330" height="150" fill="#F7F7F3" stroke="#12171A" stroke-width="2"/>
+  <text x="68" y="412" font-size="13" font-weight="700" fill="#47535A">A · DEMO ENGINE — no key, no network</text>
+  <text x="68" y="440" font-size="13" font-weight="700" fill="#12171A">3 bundled sample scenes</text>
+  <text x="68" y="460" font-size="11.5" fill="#47535A">authored hazards, markers, TBM, checklist (ko/en)</text>
+  <text x="68" y="490" font-size="13" font-weight="700" fill="#12171A">6 task-type standard checklists</text>
+  <text x="68" y="510" font-size="11.5" fill="#47535A">for any uploaded photo — UI states the photo is not read</text>
+
+  <line x1="213" y1="242" x2="213" y2="382" stroke="#12171A" stroke-width="2"/>
+  <path d="M213 382 l-4 -7 h8 z" fill="#12171A"/>
+
+  <!-- path B: bedrock -->
+  <rect x="408" y="384" width="396" height="150" fill="#F7F7F3" stroke="#D93A12" stroke-width="2"/>
+  <text x="428" y="412" font-size="13" font-weight="700" fill="#D93A12">B · VISION PATH — set VITE_ANALYZE_ENDPOINT</text>
+  <text x="428" y="440" font-size="13" font-weight="700" fill="#12171A">Lambda Function URL (Node 22) · analyze.mjs</text>
+  <text x="428" y="460" font-size="11.5" fill="#47535A">validate · strict JSON · clamp markers · timeout 20 s</text>
+  <text x="428" y="490" font-size="13" font-weight="700" fill="#12171A">Amazon Bedrock · Converse API</text>
+  <text x="428" y="510" font-size="11.5" fill="#47535A">Nova 2 Lite (global.amazon.nova-2-lite-v1:0) — ~$0.002 / photo</text>
+
+  <line x1="323" y1="198" x2="323" y2="230" stroke="#8E958F" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M398 169 L 606 169 L 606 382" fill="none" stroke="#D93A12" stroke-width="2"/>
+  <path d="M606 382 l-4 -7 h8 z" fill="#D93A12"/>
+
+  <!-- amplify hosting -->
+  <rect x="828" y="92" width="324" height="252" fill="#161C20"/>
+  <text x="848" y="122" font-size="13" font-weight="700" fill="#9AA5A9">AWS AMPLIFY (Gen 3 · free tier)</text>
+  <text x="848" y="152" font-size="15" font-weight="800" fill="#F2F1EB">Static hosting</text>
+  <text x="848" y="174" font-size="11.5" fill="#C3CCD0">aws amplifygen3 create --name snaptbm</text>
+  <text x="848" y="192" font-size="11.5" fill="#C3CCD0">aws amplifygen3 deploy</text>
+  <text x="848" y="226" font-size="15" font-weight="800" fill="#F2F1EB">Amplify skill · AWS Agent Toolkit</text>
+  <text x="848" y="248" font-size="11.5" fill="#C3CCD0">aws agent-toolkit add-skill --skill-name aws-amplify</text>
+  <text x="848" y="284" font-size="11.5" fill="#C3CCD0">GitHub Minseo033/snaptbm-amplify (MIT)</text>
+  <text x="848" y="306" font-size="11.5" fill="#C3CCD0">Live URL + /samples photos served from Amplify CDN</text>
+  <line x1="590" y1="218" x2="826" y2="218" stroke="#12171A" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="708" y="208" font-size="11.5" fill="#47535A" text-anchor="middle">npm run build → dist/</text>
+
+  <!-- bottom note -->
+  <rect x="828" y="384" width="324" height="150" fill="#F7F7F3" stroke="#8E958F" stroke-width="1.5"/>
+  <text x="848" y="412" font-size="13" font-weight="700" fill="#47535A">FAILURE HANDLING</text>
+  <text x="848" y="438" font-size="12" fill="#12171A">· endpoint error / timeout → offer task checklist</text>
+  <text x="848" y="460" font-size="12" fill="#12171A">· unknown severity → medium; marker clamped 0–1</text>
+  <text x="848" y="482" font-size="12" fill="#12171A">· rule citation missing → null (never invented)</text>
+  <text x="848" y="504" font-size="12" fill="#12171A">· records stay in localStorage, cap 20</text>
+
+  <text x="48" y="600" font-size="12.5" fill="#47535A">Every finding carries: what is visible → what to do now → the OSH Standards rule (산업안전보건기준에 관한 규칙) when verified.</text>
+  <text x="48" y="624" font-size="12.5" fill="#47535A">The model reads the photo. The score, verdict thresholds and exports are deterministic code.</text>
+  <line x1="48" y1="652" x2="1152" y2="652" stroke="#C5C8C0"/>
+  <text x="48" y="676" font-size="11.5" fill="#6C777D">SnapTBM · github.com/Minseo033/snaptbm-amplify · MIT</text>
+</svg>

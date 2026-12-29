@@ -1,0 +1,12 @@
+{
+  "name": "snaptbm-analyze",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "SnapTBM photo analysis endpoint — Lambda Function URL + Amazon Bedrock Converse API.",
+  "main": "analyze.mjs",
+  "license": "MIT",
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.0.0"
+  }
+}

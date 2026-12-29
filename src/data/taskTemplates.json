@@ -1,0 +1,325 @@
+{
+  "templates": [
+    {
+      "id": "work-at-height",
+      "label": { "ko": "고소작업", "en": "Work at height" },
+      "note": {
+        "ko": "비계·사다리·지붕 등 2m 이상에서 하는 작업",
+        "en": "Scaffold, ladder, or roof work at 2 m or more"
+      },
+      "hazards": [
+        {
+          "id": "wa-rail",
+          "severity": "critical",
+          "title": { "ko": "작업발판 끝·개구부 난간 없음", "en": "No guardrail at the platform edge or opening" },
+          "check": { "ko": "발판 끝과 개구부에 상부·중간 난간 또는 덮개가 설치돼 있는가?", "en": "Are top and mid rails or covers in place at platform edges and openings?" },
+          "action": { "ko": "안전난간과 덮개를 먼저 설치한다. 설치 전에는 끝단에서 1m 이상 떨어져 작업한다.", "en": "Install guardrails and covers first. Until then, stay 1 m back from edges." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제43조(개구부 등의 방호 조치)", "en": "OSH Standards Rule, Art. 43" }
+        },
+        {
+          "id": "wa-lanyard",
+          "severity": "critical",
+          "title": { "ko": "안전대 미체결 또는 부착설비 없음", "en": "Harness unclipped or no anchor point" },
+          "check": { "ko": "안전대를 착용했고, 걸고리를 걸 수 있는 부착설비가 있는가?", "en": "Harness worn, and is there a proper anchor to clip onto?" },
+          "action": { "ko": "상부 체결점에 걸고리를 걸고, 이동 중에도 하나는 체결 상태를 유지한다.", "en": "Clip to an overhead anchor and keep one hook on while moving." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제44조(안전대의 부착설비 등)", "en": "OSH Standards Rule, Art. 44" }
+        },
+        {
+          "id": "wa-plank",
+          "severity": "high",
+          "title": { "ko": "들뜬 발판·벌어진 틈", "en": "Lifted plank or open deck gap" },
+          "check": { "ko": "발판이 들뜨지 않았고, 발판 간 틈이 3cm 이하인가?", "en": "Are planks flat and gaps 3 cm or less?" },
+          "action": { "ko": "틈을 3cm 이하로 맞추고 발판을 둘 이상의 지지물에 고정한다.", "en": "Close gaps to 3 cm or less and secure planks to two supports." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제56조(작업발판의 구조)", "en": "OSH Standards Rule, Art. 56" }
+        },
+        {
+          "id": "wa-load",
+          "severity": "high",
+          "title": { "ko": "자재·공구 방치와 과적", "en": "Loose materials and overload" },
+          "check": { "ko": "발판 위 자재가 가장자리에 쌓여 있거나 적재하중을 넘지 않는가?", "en": "Materials kept off the edge and within the rated load?" },
+          "action": { "ko": "자재는 안쪽에 정리하고, 공구에는 달림줄을 매단다.", "en": "Move materials inward and tether hand tools." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제55조(작업발판의 최대적재하중)", "en": "OSH Standards Rule, Art. 55" }
+        }
+      ],
+      "tbm": [
+        { "ko": "2미터 이상 작업입니다. 난간부터 확인합니다.", "en": "Work at 2 m or more. Check guardrails first." },
+        { "ko": "안전대 고리는 위쪽에 걸고, 옮길 때도 하나는 걸어 둡니다.", "en": "Clip overhead and keep one hook on when moving." },
+        { "ko": "들뜬 발판과 3cm 넘는 틈은 고치고 올라갑니다.", "en": "Fix lifted planks and gaps over 3 cm before stepping on." },
+        { "ko": "자재는 안쪽에, 공구는 달림줄을 매답니다.", "en": "Materials inside, tools tethered." },
+        { "ko": "위험하면 멈추고 반장에게 알립니다.", "en": "If it feels unsafe, stop and call the foreman." }
+      ],
+      "checklist": [
+        { "id": "wa-c1", "text": { "ko": "발판 끝·개구부 난간 또는 덮개 설치", "en": "Guardrails or covers at edges and openings" } },
+        { "id": "wa-c2", "text": { "ko": "안전대 착용·걸고리 체결", "en": "Harness worn, hooks clipped" } },
+        { "id": "wa-c3", "text": { "ko": "발판 틈 3cm 이하, 들뜬 발판 고정", "en": "Deck gaps ≤ 3 cm, lifted planks fixed" } },
+        { "id": "wa-c4", "text": { "ko": "자재 정리, 적재하중 이내", "en": "Materials tidied, load within limit" } },
+        { "id": "wa-c5", "text": { "ko": "발판 아래 출입 통제", "en": "Exclusion zone below" } }
+      ]
+    },
+    {
+      "id": "electrical",
+      "label": { "ko": "전기작업", "en": "Electrical work" },
+      "note": { "ko": "배전반·분전함·케이블 등 충전부 취급 및 점검", "en": "Panel, switchboard, or cable work" },
+      "hazards": [
+        {
+          "id": "el-loto",
+          "severity": "critical",
+          "title": { "ko": "전원 차단·잠금·검전 없음", "en": "No lockout or voltage check" },
+          "check": { "ko": "해당 회로를 차단하고 잠금·꼬리표를 건 뒤 검전기로 무전압을 확인했는가?", "en": "Circuit de-energized, locked and tagged, then tested for zero voltage?" },
+          "action": { "ko": "차단→잠금·꼬리표→검전 순서를 지키고, 확인 전에는 충전부에 손대지 않는다.", "en": "Follow de-energize, lock and tag, then test. Do not touch until verified." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제319조(정전전로에서의 전기작업)", "en": "OSH Standards Rule, Art. 319" }
+        },
+        {
+          "id": "el-ppe",
+          "severity": "critical",
+          "title": { "ko": "절연 보호구 없이 작업", "en": "No insulating PPE" },
+          "check": { "ko": "절연장갑, 절연매트, 절연공구를 착용·사용하는가?", "en": "Insulating gloves, mat, and tools in use?" },
+          "action": { "ko": "절연장갑·절연매트·절연공구 없이 충전부에 접근하지 않는다.", "en": "Never approach live parts without gloves, mat, and insulated tools." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제321조, 제323조", "en": "OSH Standards Rule, Art. 321, Art. 323" }
+        },
+        {
+          "id": "el-water",
+          "severity": "high",
+          "title": { "ko": "젖은 바닥·누수", "en": "Wet floor or leak" },
+          "check": { "ko": "배전반 아래 바닥이 젖어 있거나 물이 고여 있지 않은가?", "en": "Is the floor dry under the panel?" },
+          "action": { "ko": "전원을 내리고 누수를 막은 뒤 물기를 제거·건조한다.", "en": "Cut power, stop the leak, remove and dry the water." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제321조(충전전로에서의 전기작업)", "en": "OSH Standards Rule, Art. 321" }
+        },
+        {
+          "id": "el-cable",
+          "severity": "medium",
+          "title": { "ko": "케이블 피복 손상", "en": "Damaged cable insulation" },
+          "check": { "ko": "피복이 벗겨지거나 임시로 이어 붙인 전선이 없는가?", "en": "Any torn insulation or temporary splices?" },
+          "action": { "ko": "손상 케이블은 교체하고 입선부를 마감한다.", "en": "Replace damaged cable and seal the entry." },
+          "rule": null
+        }
+      ],
+      "tbm": [
+        { "ko": "전기 작업입니다. 전원부터 내립니다.", "en": "Electrical work. Cut the power first." },
+        { "ko": "잠금·꼬리표 걸고, 검전기로 무전압 확인합니다.", "en": "Lock and tag, then verify zero voltage." },
+        { "ko": "바닥이 젖어 있으면 물부터 닦습니다.", "en": "Wet floor? Dry it first." },
+        { "ko": "절연장갑·절연매트 없이 만지지 않습니다.", "en": "No touching without insulating gloves and mat." },
+        { "ko": "전원 복구 전에 주변 인원을 확인합니다.", "en": "Check everyone is clear before re-energizing." }
+      ],
+      "checklist": [
+        { "id": "el-c1", "text": { "ko": "회로 차단·잠금·꼬리표 부착", "en": "Circuit off, locked and tagged" } },
+        { "id": "el-c2", "text": { "ko": "검전기로 무전압 확인", "en": "Zero voltage verified" } },
+        { "id": "el-c3", "text": { "ko": "절연장갑·절연매트·절연공구 사용", "en": "Insulating gloves, mat, tools used" } },
+        { "id": "el-c4", "text": { "ko": "누수·물기 제거 후 작업", "en": "Leak and water cleared" } },
+        { "id": "el-c5", "text": { "ko": "손상 케이블 교체", "en": "Damaged cable replaced" } }
+      ]
+    },
+    {
+      "id": "excavation",
+      "label": { "ko": "굴착작업", "en": "Excavation" },
+      "note": { "ko": "터파기·트렌치·지중 배관 작업", "en": "Digging, trenches, buried pipes" },
+      "hazards": [
+        {
+          "id": "ex-shoring",
+          "severity": "critical",
+          "title": { "ko": "흙막이 없는 수직 굴착면", "en": "Unshored vertical wall" },
+          "check": { "ko": "흙막이 지보공 또는 안전한 구배가 적용됐는가?", "en": "Shoring or a safe slope in place?" },
+          "action": { "ko": "흙막이 또는 구배 적용 전에는 트렌치 안 작업을 중지한다.", "en": "Stop trench work until shoring or a safe slope is in." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제339조, 제340조", "en": "OSH Standards Rule, Art. 339, Art. 340" }
+        },
+        {
+          "id": "ex-spoil",
+          "severity": "high",
+          "title": { "ko": "가장자리 토석 적치", "en": "Spoil at the edge" },
+          "check": { "ko": "파낸 흙이 굴착면 가장자리에 쌓여 있지 않은가?", "en": "Is excavated soil kept back from the lip?" },
+          "action": { "ko": "토석을 가장자리에서 이격해 쌓는다.", "en": "Move the stockpile back from the edge." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제340조", "en": "OSH Standards Rule, Art. 340" }
+        },
+        {
+          "id": "ex-barrier",
+          "severity": "high",
+          "title": { "ko": "방호울타리·출입 사다리 없음", "en": "No barrier or ladder" },
+          "check": { "ko": "가장자리에 울타리와 경고 표지가 있고, 출입 사다리가 설치됐는가?", "en": "Barriers, signs, and an access ladder in place?" },
+          "action": { "ko": "울타리·표지·사다리를 설치하고 출입을 통제한다.", "en": "Install barriers, signs, and a ladder; control access." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제340조", "en": "OSH Standards Rule, Art. 340" }
+        },
+        {
+          "id": "ex-water",
+          "severity": "medium",
+          "title": { "ko": "누수·배수 불량", "en": "Leak or poor drainage" },
+          "check": { "ko": "트렌치 안에 물이 고이거나 흙벽이 젖어 있지 않은가?", "en": "Standing water or saturated walls?" },
+          "action": { "ko": "누수를 막고 물을 빼낸 뒤 흙벽을 다시 확인한다.", "en": "Stop the leak, pump water out, re-inspect walls." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제339조제2항", "en": "OSH Standards Rule, Art. 339(2)" }
+        }
+      ],
+      "tbm": [
+        { "ko": "굴착 작업입니다. 흙막이부터 확인합니다.", "en": "Excavation. Check shoring first." },
+        { "ko": "파낸 흙은 가장자리에 쌓지 않습니다.", "en": "Keep spoil off the edge." },
+        { "ko": "울타리 치고, 사다리로만 드나듭니다.", "en": "Barrier the edge. Ladder only." },
+        { "ko": "물이 고이면 흙벽이 약해집니다. 먼저 뺍니다.", "en": "Water weakens the wall. Pump it out first." },
+        { "ko": "흙이 갈라지면 즉시 올라와 알립니다.", "en": "Soil cracking? Get out and report." }
+      ],
+      "checklist": [
+        { "id": "ex-c1", "text": { "ko": "흙막이 지보공 또는 안전구배", "en": "Shoring or safe slope" } },
+        { "id": "ex-c2", "text": { "ko": "토석 이격 적치", "en": "Spoil stockpiled back" } },
+        { "id": "ex-c3", "text": { "ko": "방호울타리·경고 표지", "en": "Barrier and signs" } },
+        { "id": "ex-c4", "text": { "ko": "출입 사다리 설치", "en": "Access ladder installed" } },
+        { "id": "ex-c5", "text": { "ko": "누수 차단·배수", "en": "Leak stopped, drained" } }
+      ]
+    },
+    {
+      "id": "hot-work",
+      "label": { "ko": "화기작업", "en": "Hot work" },
+      "note": { "ko": "용접·용단·연마 등 불꽃이 발생하는 작업", "en": "Welding, cutting, grinding and other spark work" },
+      "hazards": [
+        {
+          "id": "hw-spark",
+          "severity": "critical",
+          "title": { "ko": "불티 비산 방지 조치 없음", "en": "No spark containment" },
+          "check": { "ko": "용접불티 비산방지덮개·방화포로 주변 가연물을 덮었는가?", "en": "Are combustibles covered with fire blankets or spark screens?" },
+          "action": { "ko": "작업 전 가연물을 치우거나 방화포로 덮고, 인화성 증기를 환기한다.", "en": "Clear or cover combustibles and ventilate flammable vapors before work." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제241조(화재위험작업 시의 준수사항)", "en": "OSH Standards Rule, Art. 241" }
+        },
+        {
+          "id": "hw-watch",
+          "severity": "high",
+          "title": { "ko": "화재감시자 미배치", "en": "No fire watch" },
+          "check": { "ko": "작업반경 11m 안에 가연물이 있을 때 화재감시자를 배치했는가?", "en": "With combustibles within 11 m, is a fire watch posted?" },
+          "action": { "ko": "화재감시자를 지정해 작업 중 배치하고, 대피용 방연장비를 지급한다.", "en": "Assign a fire watch during the job and provide escape masks." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제241조의2(화재감시자)", "en": "OSH Standards Rule, Art. 241-2" }
+        },
+        {
+          "id": "hw-ext",
+          "severity": "high",
+          "title": { "ko": "소화기구·절차 미비", "en": "No extinguisher or procedure" },
+          "check": { "ko": "소화기구를 비치하고 작업 절차와 위험물 현황을 파악했는가?", "en": "Extinguisher on hand, procedure set, hazards identified?" },
+          "action": { "ko": "소화기구를 즉시 쓸 수 있는 곳에 두고 작업 절차를 정한다.", "en": "Stage extinguishers within reach and set the work procedure." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제241조제2항", "en": "OSH Standards Rule, Art. 241(2)" }
+        },
+        {
+          "id": "hw-post",
+          "severity": "medium",
+          "title": { "ko": "작업 내용·점검 사항 미게시", "en": "Work notice missing" },
+          "check": { "ko": "작업 내용, 시간, 안전점검 사항을 작업장에 서면으로 게시했는가?", "en": "Work content, time, and checks posted at the site?" },
+          "action": { "ko": "작업 시작부터 종료까지 서면으로 게시한다.", "en": "Post the notice in writing from start to finish." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제241조제4항", "en": "OSH Standards Rule, Art. 241(4)" }
+        }
+      ],
+      "tbm": [
+        { "ko": "화기작업입니다. 주변 가연물부터 치웁니다.", "en": "Hot work. Clear combustibles first." },
+        { "ko": "방화포로 덮고, 소화기를 손 닿는 곳에 둡니다.", "en": "Cover with fire blanket. Extinguisher within reach." },
+        { "ko": "반경 11미터 안에 가연물이 있으면 화재감시자를 둡니다.", "en": "Combustibles within 11 m? Post a fire watch." },
+        { "ko": "인화성 증기가 남지 않게 환기합니다.", "en": "Ventilate until flammable vapors are gone." },
+        { "ko": "작업 후 불티가 남았는지 30분 이상 확인합니다.", "en": "Check for smoldering sparks for at least 30 minutes after." }
+      ],
+      "checklist": [
+        { "id": "hw-c1", "text": { "ko": "가연물 제거·방화포 덮개", "en": "Combustibles removed or covered" } },
+        { "id": "hw-c2", "text": { "ko": "화재감시자 배치", "en": "Fire watch posted" } },
+        { "id": "hw-c3", "text": { "ko": "소화기구 비치", "en": "Extinguisher staged" } },
+        { "id": "hw-c4", "text": { "ko": "작업 내용·시간 게시", "en": "Work notice posted" } },
+        { "id": "hw-c5", "text": { "ko": "작업 후 불티 확인", "en": "Post-work spark check" } }
+      ]
+    },
+    {
+      "id": "lifting",
+      "label": { "ko": "중량물 인양", "en": "Lifting" },
+      "note": { "ko": "크레인·굴착기 등으로 자재·장비를 들어 올리는 작업", "en": "Crane or excavator lifts of material and equipment" },
+      "hazards": [
+        {
+          "id": "lf-load",
+          "severity": "critical",
+          "title": { "ko": "정격하중 초과·달기구 불량", "en": "Overload or bad rigging" },
+          "check": { "ko": "인양물 무게가 정격하중 이내이고, 와이어로프·체인에 손상이 없는가?", "en": "Load within rated capacity, and slings free of damage?" },
+          "action": { "ko": "정격하중을 확인하고 손상된 달기구는 즉시 교체한다.", "en": "Check the rated load and replace damaged rigging at once." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제135조(과부하의 제한 등), 제133조", "en": "OSH Standards Rule, Art. 135, Art. 133" }
+        },
+        {
+          "id": "lf-signal",
+          "severity": "critical",
+          "title": { "ko": "신호수 없음·하물 아래 출입", "en": "No spotter, people under the load" },
+          "check": { "ko": "신호수를 지정했고, 인양물 아래에 근로자가 없는가?", "en": "Spotter assigned and nobody under the load?" },
+          "action": { "ko": "신호수를 배치하고 하물 아래·이동 경로 출입을 금지한다.", "en": "Post a spotter and keep everyone out from under the load and its path." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제40조(신호), 제221조의5(인양작업 시 조치)", "en": "OSH Standards Rule, Art. 40, Art. 221-5" }
+        },
+        {
+          "id": "lf-hook",
+          "severity": "high",
+          "title": { "ko": "해지장치 미사용", "en": "Safety latch not used" },
+          "check": { "ko": "훅의 해지장치를 사용하고, 고리걸이 상태가 안정적인가?", "en": "Hook latch engaged and rigging seated properly?" },
+          "action": { "ko": "해지장치가 있는 훅만 사용하고, 짐을 걸 때 반드시 잠근다.", "en": "Use hooks with latches and engage them on every lift." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제137조(해지장치의 사용)", "en": "OSH Standards Rule, Art. 137" }
+        },
+        {
+          "id": "lf-mark",
+          "severity": "medium",
+          "title": { "ko": "정격하중 표시 없음", "en": "No rated-load marking" },
+          "check": { "ko": "양중기와 달기구에 정격하중이 보이는 곳에 표시돼 있는가?", "en": "Rated load visible on the machine and rigging?" },
+          "action": { "ko": "정격하중·경고표시를 부착하고 운전자와 작업자에게 공유한다.", "en": "Attach rated-load and warning markings and brief the crew." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제133조(정격하중 등의 표시)", "en": "OSH Standards Rule, Art. 133" }
+        }
+      ],
+      "tbm": [
+        { "ko": "인양 작업입니다. 무게와 정격하중부터 확인합니다.", "en": "Lift. Check the load weight against rated capacity." },
+        { "ko": "신호수 한 사람만 신호합니다.", "en": "One spotter gives signals." },
+        { "ko": "짐 아래와 이동 경로에 서지 않습니다.", "en": "Never stand under the load or in its path." },
+        { "ko": "훅 해지장치를 걸고, 손상된 줄은 쓰지 않습니다.", "en": "Engage the hook latch. No damaged slings." },
+        { "ko": "조금이라도 이상하면 내리고 다시 겁니다.", "en": "Anything off? Lower it and re-rig." }
+      ],
+      "checklist": [
+        { "id": "lf-c1", "text": { "ko": "정격하중 이내·달기구 손상 확인", "en": "Load within capacity, rigging undamaged" } },
+        { "id": "lf-c2", "text": { "ko": "신호수 배치", "en": "Spotter posted" } },
+        { "id": "lf-c3", "text": { "ko": "하물 아래·경로 출입 통제", "en": "Area under load cleared" } },
+        { "id": "lf-c4", "text": { "ko": "해지장치 사용", "en": "Hook latch engaged" } },
+        { "id": "lf-c5", "text": { "ko": "정격하중 표시 확인", "en": "Rated-load marking checked" } }
+      ]
+    },
+    {
+      "id": "confined-space",
+      "label": { "ko": "밀폐공간", "en": "Confined space" },
+      "note": { "ko": "맨홀·집수정·탱크 등 산소결핍·유해가스 위험 장소", "en": "Manholes, sumps, tanks where oxygen or gas may be dangerous" },
+      "hazards": [
+        {
+          "id": "cs-test",
+          "severity": "critical",
+          "title": { "ko": "산소·유해가스 측정 없이 진입", "en": "Entering without gas testing" },
+          "check": { "ko": "진입 전에 산소와 유해가스 농도를 측정하고 적정공기인지 확인했는가?", "en": "Was oxygen and gas measured and air confirmed safe before entry?" },
+          "action": { "ko": "측정 없이 들어가지 않는다. 산소 18~23.5%, 유해가스 기준 이내일 때만 진입한다.", "en": "No entry without measurement. Enter only within safe oxygen and gas limits." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제619조의2(산소 및 유해가스 농도의 측정 및 기록 등)", "en": "OSH Standards Rule, Art. 619-2" }
+        },
+        {
+          "id": "cs-vent",
+          "severity": "critical",
+          "title": { "ko": "환기·감시인 없음", "en": "No ventilation or attendant" },
+          "check": { "ko": "작업 전·중 환기를 하고, 외부에 감시인을 두고 연락 설비를 갖췄는가?", "en": "Ventilated before and during work, attendant outside with comms?" },
+          "action": { "ko": "환기하고 감시인을 배치한다. 감시인은 밖을 떠나지 않는다.", "en": "Ventilate and post an attendant who does not leave." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제620조(환기 등), 제623조(감시인의 배치 등)", "en": "OSH Standards Rule, Art. 620, Art. 623" }
+        },
+        {
+          "id": "cs-resp",
+          "severity": "high",
+          "title": { "ko": "호흡용 보호구 미지급", "en": "No respiratory protection" },
+          "check": { "ko": "적정공기가 유지되지 않을 때 송기마스크 또는 공기호흡기를 지급·착용했는가?", "en": "Supplied-air respirators issued and worn when air is not safe?" },
+          "action": { "ko": "공기호흡기·송기마스크를 지급하고 착용을 확인한다.", "en": "Issue and check SCBA or supplied-air respirators." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제620조제1항", "en": "OSH Standards Rule, Art. 620(1)" }
+        },
+        {
+          "id": "cs-rescue",
+          "severity": "high",
+          "title": { "ko": "구조·대피 장비 없음", "en": "No rescue equipment" },
+          "check": { "ko": "안전대·구명밧줄, 사다리, 공기호흡기 등 대피·구조 기구를 비치했는가?", "en": "Harness, lifeline, ladder, and escape respirators staged?" },
+          "action": { "ko": "대피·구조 기구를 출입구에 준비하고 인원 점검을 한다.", "en": "Stage rescue and escape gear at the entry and log everyone in and out." },
+          "rule": { "ko": "산업안전보건기준에 관한 규칙 제624조(안전대 등), 제625조(대피용 기구의 비치)", "en": "OSH Standards Rule, Art. 624, Art. 625" }
+        }
+      ],
+      "tbm": [
+        { "ko": "밀폐공간입니다. 측정 없이 들어가지 않습니다.", "en": "Confined space. No entry without testing." },
+        { "ko": "산소 18~23.5% 확인하고 환기합니다.", "en": "Confirm oxygen 18–23.5% and ventilate." },
+        { "ko": "감시인은 밖에서 연락을 끊지 않습니다.", "en": "Attendant stays outside, in contact." },
+        { "ko": "송기마스크, 안전대, 구명줄을 준비합니다.", "en": "Supplied-air mask, harness, lifeline ready." },
+        { "ko": "몸이 이상하면 바로 대피하고 밖에서 구조합니다.", "en": "Feel wrong? Evacuate. Rescue from outside." }
+      ],
+      "checklist": [
+        { "id": "cs-c1", "text": { "ko": "산소·유해가스 농도 측정", "en": "Oxygen and gas measured" } },
+        { "id": "cs-c2", "text": { "ko": "작업 전·중 환기", "en": "Ventilated before and during" } },
+        { "id": "cs-c3", "text": { "ko": "감시인 배치·연락 설비", "en": "Attendant posted with comms" } },
+        { "id": "cs-c4", "text": { "ko": "호흡용 보호구 지급·착용", "en": "Respirators issued and worn" } },
+        { "id": "cs-c5", "text": { "ko": "대피·구조 기구 비치, 인원 점검", "en": "Escape and rescue gear staged, headcount" } }
+      ]
+    }
+  ]
+}

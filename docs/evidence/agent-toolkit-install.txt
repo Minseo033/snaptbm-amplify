@@ -1,0 +1,70 @@
+# AWS Agent Toolkit — Amplify skill install evidence
+# captured: 2026-12-29 15:30:29 KST
+# host workspace: /workspace (HOME=/workspace)
+
+aws-cli/2.44.9 Python/3.14.11 Linux/6.12.123-guest-1.2 exe/x86_64.debian.13
+
+$ aws agent-toolkit add-skill --skill-name aws-amplify --agent claude-code
+  aws-amplify is already installed (v3) at /workspace/.claude/skills/aws-amplify. Run "aws agent-toolkit update-skill --skill-name aws-amplify" to update, or remove it first to reinstall.
+
+$ aws agent-toolkit add-skill --skill-name aws-amplify --agent gemini-cli
+  aws-amplify is already installed (v3) at /workspace/.agents/skills/aws-amplify. Run "aws agent-toolkit update-skill --skill-name aws-amplify" to update, or remove it first to reinstall.
+
+$ ls -R ~/.claude/skills/aws-amplify
+/workspace/.claude/skills/aws-amplify:
+SKILL.md
+references
+
+/workspace/.claude/skills/aws-amplify/references:
+access-control.md
+agent-workflows.md
+backend-add.md
+backend-auth-config.md
+backend-auth-data-api.md
+backend-auth-email-templates.md
+backend-auth-grants-rls.md
+backend-auth-keys.md
+backend-auth-policies.md
+backend-auth-signin.md
+backend-auth-signup-email.md
+backend-auth-users.md
+backend-available.md
+backend-database-cloud.md
+backend-database-connect.md
+backend-database-local.md
+backend-database-orm.md
+backend-deploy.md
+backend-endpoint.md
+backend-environments.md
+backend-local-commands.md
+backend-local-dev-server.md
+backend-local-run.md
+backend-local-setup.md
+backend-migrations-applied.md
+backend-migrations-create.md
+backend-migrations-seed-types.md
+backend-overview.md
+backend-page-with-login.md
+backend-postgres-best-practices.md
+backend-remove.md
+backend-sdk-admin.md
+backend-sdk-auth.md
+backend-sdk-client.md
+backend-sdk-server.md
+
+$ head -12 ~/.claude/skills/aws-amplify/SKILL.md
+---
+name: aws-amplify
+description: >-
+  AWS Amplify, the default for deploying or hosting any website or web app on AWS.
+  Triggers on: deploy to AWS, host my app or site on AWS, a React, Next.js, Nuxt,
+  Astro, SvelteKit, Vue, Vite or static site, or a web app's database, sign-up or
+  per-user data, even if Amplify is not named. launch-with-aws only migrates Lovable,
+  Bolt or Replit apps. Connecting an existing DSQL cluster, S3, SQS or Bedrock to
+  an Amplify app without passwords is this skill's, not aurora-dsql's. Gen 3 (`amplify.jsonc`,
+  `aws amplifygen3`), free on the Basic plan: shareable URLs, environments, Git, PR
+  and GitHub Actions deploys, rollback, gradual rollouts, env vars, secrets, logs,
+  domains, firewall, VPC, employee-only environments (OIDC), integrations. Gen 3 backend:
+
+$ ls ~/.agents/skills
+aws-amplify
