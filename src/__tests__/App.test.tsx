@@ -3,6 +3,11 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from '../App';
 import { LOCALE_KEY } from '../lib/storage';
 
+function renderInKorean(): void {
+  render(<App />);
+  fireEvent.click(screen.getByRole('button', { name: '한국어' }));
+}
+
 describe('SnapTBM App UI flow', () => {
   const writeTextMock = vi.fn<(_text: string) => Promise<void>>();
 
@@ -21,35 +26,47 @@ describe('SnapTBM App UI flow', () => {
     vi.restoreAllMocks();
   });
 
-  it('renders home screen with title, drop zone, 3 sample scenes, and 6 task chips', () => {
+  it('renders the home screen in English by default with title, drop zone, 3 sample scenes, and 6 task chips', () => {
     render(<App />);
-
-    expect(
-      screen.getByRole('heading', { level: 1, name: '사진 한 장, 10초 TBM' }),
-    ).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: '사진 찍기 / 선택' })).toBeInTheDocument();
-    expect(screen.getByText('3층 외벽 비계 작업')).toBeInTheDocument();
-    expect(screen.getByText('지하 기계실 배전반 점검')).toBeInTheDocument();
-    expect(screen.getByText('인도 옆 터파기')).toBeInTheDocument();
-    expect(screen.getByText('고소작업')).toBeInTheDocument();
-    expect(screen.getByText('밀폐공간')).toBeInTheDocument();
-  });
-
-  it('switches locale to EN and persists in localStorage', () => {
-    render(<App />);
-
-    const enButton = screen.getByRole('button', { name: 'EN' });
-    fireEvent.click(enButton);
 
     expect(
       screen.getByRole('heading', { level: 1, name: 'One photo. A 10-second TBM.' }),
     ).toBeInTheDocument();
-    expect(enButton).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByRole('button', { name: 'Take or choose photo' })).toBeInTheDocument();
+    expect(screen.getByText('Third-floor exterior scaffold')).toBeInTheDocument();
+    expect(screen.getByText('Basement electrical panel check')).toBeInTheDocument();
+    expect(screen.getByText('Trench beside the sidewalk')).toBeInTheDocument();
+    expect(screen.getByText('Work at height')).toBeInTheDocument();
+    expect(screen.getByText('Confined space')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'EN' })).toHaveAttribute('aria-pressed', 'true');
+    expect(window.localStorage.getItem(LOCALE_KEY)).toBe('en');
+  });
+
+  it('defaults to EN and switches locale to 한국어 and back, persisting the choice', () => {
+    render(<App />);
+
+    expect(
+      screen.getByRole('heading', { level: 1, name: 'One photo. A 10-second TBM.' }),
+    ).toBeInTheDocument();
+    expect(window.localStorage.getItem(LOCALE_KEY)).toBe('en');
+
+    fireEvent.click(screen.getByRole('button', { name: '한국어' }));
+    expect(
+      screen.getByRole('heading', { level: 1, name: '사진 한 장, 10초 TBM' }),
+    ).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: '한국어' })).toHaveAttribute('aria-pressed', 'true');
+    expect(window.localStorage.getItem(LOCALE_KEY)).toBe('ko');
+
+    fireEvent.click(screen.getByRole('button', { name: 'EN' }));
+    expect(
+      screen.getByRole('heading', { level: 1, name: 'One photo. A 10-second TBM.' }),
+    ).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'EN' })).toHaveAttribute('aria-pressed', 'true');
     expect(window.localStorage.getItem(LOCALE_KEY)).toBe('en');
   });
 
   it('opens a sample report, toggles checklist progress, copies text, and saves to recent records', async () => {
-    render(<App />);
+    renderInKorean();
 
     fireEvent.click(screen.getByRole('button', { name: /3층 외벽 비계 작업/ }));
 
@@ -103,7 +120,7 @@ describe('SnapTBM App UI flow', () => {
   });
 
   it('opens a task-type standard checklist without photo markup', () => {
-    render(<App />);
+    renderInKorean();
 
     fireEvent.click(screen.getByRole('button', { name: /화기작업/ }));
 
@@ -116,7 +133,7 @@ describe('SnapTBM App UI flow', () => {
   });
 
   it('shows a specific error when uploading an unsupported file type', () => {
-    render(<App />);
+    renderInKorean();
 
     const input = screen.getByLabelText('사진 찍기 / 선택');
     const badFile = new File(['hello'], 'notes.txt', { type: 'text/plain' });
@@ -128,7 +145,7 @@ describe('SnapTBM App UI flow', () => {
   });
 
   it('shows inline demo task picker when uploading a valid photo and attaches photo to template report', async () => {
-    render(<App />);
+    renderInKorean();
 
     const input = screen.getByLabelText('사진 찍기 / 선택');
     const photo = new File([new Uint8Array([0xff, 0xd8, 0xff])], 'site.jpg', {
@@ -154,7 +171,7 @@ describe('SnapTBM App UI flow', () => {
   });
 
   it('runs and stops the 10-second TBM countdown', () => {
-    render(<App />);
+    renderInKorean();
     fireEvent.click(screen.getByRole('button', { name: /인도 옆 터파기/ }));
 
     expect(screen.getByText('00:10')).toBeInTheDocument();
@@ -166,7 +183,7 @@ describe('SnapTBM App UI flow', () => {
   });
 
   it('links photo markers and finding rows bidirectionally', () => {
-    render(<App />);
+    renderInKorean();
     fireEvent.click(screen.getByRole('button', { name: /3층 외벽 비계 작업/ }));
 
     const marker2 = screen.getByRole('button', {

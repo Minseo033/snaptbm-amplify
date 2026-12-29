@@ -10,13 +10,13 @@ marked ⬜ needs the user's AWS account, Builder Center session, or recording.
 
 ## 2. GitHub repository
 
-- ✅ `Minseo033/snaptbm-amplify` created (Private), `main` branch, commits pushed.
+- ✅ `Minseo033/snaptbm-amplify` created, `main` branch, commits pushed.
 - ✅ `LICENSE` = MIT (OSI-approved, required by the Rules tab).
 - ✅ README with setup + deploy + architecture.
-- ⬜ **Switch the repo to Public** right before submission (rules require a public GitHub
-  repo). Not done yet — the user has not approved making it public.
-  `gh repo edit Minseo033/snaptbm-amplify --visibility public --accept-visibility-change-consequences`
-  (or Settings → Danger zone → Change visibility).
+- ✅ **Switched to Public on 2026-12-29** (GitHub Settings → Danger zone → Change visibility;
+  verified anonymously: github.com page / raw README / API all HTTP 200).
+- ✅ The UI defaults to **English** (`<html lang="en">`, title `SnapTBM — One photo, a 10-second TBM`);
+  the **한국어** toggle switches the whole app to Korean and the choice is remembered.
 
 ## 3. AWS Agent Toolkit + Amplify skill (required proof)
 
@@ -31,6 +31,16 @@ marked ⬜ needs the user's AWS account, Builder Center session, or recording.
   Builder Center project.
 
 ## 4. Deploy the live app on AWS Amplify (free tier)
+
+> **AWS account status (2026-12-29):** a new free-tier account was created with Google
+> (`kim6323b12@gmail.com`): management account `328517706947`, org `o-5zpz5ih4ia`.
+> The first USD $1 payment-method hold was declined (temporary insufficient balance); the
+> card was topped up and re-authenticated via 3-D Secure ("card added successfully"), but
+> the management account was then closed by AWS pending review (0 projects, Create project
+> disabled). **AWS Support case `179852780100352`** (Account Activation → Account
+> Verification, status Open, opened 2026-12-29 16:03 KST) requests manual review and
+> reactivation. Reply expected at kim6323b12@gmail.com within 24 h. The live URL below is
+> blocked until AWS reopens the account.
 
 ```bash
 aws login                                        # or: aws sso login
@@ -56,7 +66,11 @@ Optional vision path (real photo reading):
 
 ## 5. Demo video (under 3:00)
 
-- ⬜ Record following [`docs/DEMO_SCRIPT.md`](DEMO_SCRIPT.md) (target 2:40).
+- ✅ Demo video produced: `downloads/snaptbm_demo.mp4` — 2:14.7, 1280×720, H.264 + AAC,
+  English UI (KO toggle shown mid-video), English narration (TTS voice Charon), title card
+  opening with the competition name, architecture + code scenes, end card.
+  Script/whatever: `docs/DEMO_SCRIPT.md`. (End card live-URL line pending Amplify deploy.)
+- ⬜ Upload the MP4, following [`docs/DEMO_SCRIPT.md`](DEMO_SCRIPT.md) for title/description.
 - ⬜ First spoken line: this is a submission for the **AWS Amplify your Ideas Competition**.
 - ⬜ Upload **publicly** to YouTube (or Vimeo / Facebook Video / Youku) — no copyrighted music.
 - ⬜ Description's **first line**: `#AWSAmplifyCompetition`.

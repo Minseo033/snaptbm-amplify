@@ -112,14 +112,16 @@ export function clearRecords(): Report[] {
   return [];
 }
 
+export const DEFAULT_LOCALE: Locale = 'en';
+
 export function loadLocale(): Locale {
   const storage = getStorage();
-  if (!storage) return 'ko';
+  if (!storage) return DEFAULT_LOCALE;
   try {
     const raw = storage.getItem(LOCALE_KEY);
-    return raw === 'en' ? 'en' : 'ko';
+    return raw === 'ko' ? 'ko' : DEFAULT_LOCALE;
   } catch {
-    return 'ko';
+    return DEFAULT_LOCALE;
   }
 }
 

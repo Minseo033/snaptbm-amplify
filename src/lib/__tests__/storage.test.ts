@@ -82,10 +82,12 @@ describe('storage', () => {
     expect(loadRecords()).toEqual([]);
   });
 
-  it('persists locale and site name under expected keys', () => {
+  it('persists locale and site name under expected keys (default locale is English)', () => {
+    expect(loadLocale()).toBe('en');
+    saveLocale('ko');
+    expect(window.localStorage.getItem(LOCALE_KEY)).toBe('ko');
     expect(loadLocale()).toBe('ko');
     saveLocale('en');
-    expect(window.localStorage.getItem(LOCALE_KEY)).toBe('en');
     expect(loadLocale()).toBe('en');
 
     expect(loadSiteName()).toBe('');

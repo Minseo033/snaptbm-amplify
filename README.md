@@ -1,8 +1,8 @@
 # SnapTBM
 
 **One worksite photo → hazard worksheet → 10-second toolbox meeting.**
-Korean + English. Built for small construction, facilities and maintenance crews that have no
-dedicated safety manager.
+English by default, one tap to 한국어 (bilingual worksheet and TBM brief). Built for small
+construction, facilities and maintenance crews that have no dedicated safety manager.
 
 > Entry for the AWS **Amplify Your Ideas** hackathon — category `#workplace-efficiency`.
 > Rules check: [`docs/OFFICIAL_RULES.md`](docs/OFFICIAL_RULES.md) · Article draft:

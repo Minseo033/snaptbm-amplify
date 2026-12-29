@@ -131,8 +131,8 @@ The earlier one-line summary in the contest mini-app said: AWS Builder Center ac
 Amplify free-tier app, 500+ word build article, <3 min video. The live page adds:
 
 1. **AWS Agent Toolkit + Amplify skill proof is mandatory** — not mentioned before.
-2. **Repo must be public with an OSI license** — the brief said Private repo; we created it
-   Private and keep it Private until the user approves switching to Public.
+2. **Repo must be public with an OSI license** — we created it Private and switched it to
+   **Public on 2026-12-29** after user approval (MIT license kept; no secrets/PII in history).
 3. **Video must verbally name the competition at the start, and the description must start
    with `#AWSAmplifyCompetition`**, public upload on an accepted video platform.
 4. **Article must live on AWS Builder Center** and include running cost, category, and
